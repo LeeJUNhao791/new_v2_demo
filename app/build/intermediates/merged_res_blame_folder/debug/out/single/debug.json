@@ -1,0 +1,422 @@
+[
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_i.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\i.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_main.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_label_test.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_label_test.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_b.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\b.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_small_character_size.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\small_character_size.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_icon_loading.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\icon_loading.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_menu_btn_setting.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\menu_btn_setting.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_album.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\album.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_rect_normal.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\rect_normal.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_ask_click.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_ask_click.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_e.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\e.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_templet.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\templet.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_label_barcode.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_label_barcode.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_raise_selected.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\raise_selected.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v21_ic_launcher_background.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v21\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_barcode.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\barcode.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_double_width.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\double_width.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_label.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\fragment_label.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_h.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\h.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\anim_slide_left_in.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\anim\\slide_left_in.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_arrow_right.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\arrow_right.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_o.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\o.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_base.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_base.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_bang.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_bang.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_loading_layout.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\loading_layout.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_double_size.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\double_size.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\xml_file_paths.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_c.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\c.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_n.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\n.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_no_label_template.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_no_label_template.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_custom_title_bar.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\custom_title_bar.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_f.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\f.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_find.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_find.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_btn_right_circle_shape.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\btn_right_circle_shape.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_align_right.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\align_right.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_rect_pressed.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\rect_pressed.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_under_line.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\under_line.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_align_center.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\align_center.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_treble_size.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\treble_size.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_camera.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\camera.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_l.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\l.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_label_pic.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_label_pic.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_bang_click.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_bang_click.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_toolbar_layout.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\toolbar_layout.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_text_view_shape.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\text_view_shape.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_double_height.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\double_height.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_findclick.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_findclick.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_anim_loading.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\anim_loading.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\anim_slide_right_out.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\anim\\slide_right_out.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_label_template.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_label_template.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_selector_tab_bang.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\selector_tab_bang.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_align_left.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\align_left.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_text.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_text.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\anim_slide_left_out.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\anim\\slide_left_out.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_icon_about.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\icon_about.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_k.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\k.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_text.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\text.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_picture.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\picture.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_d.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\d.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_flat_selector.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\flat_selector.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_selector_tab_find.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\selector_tab_find.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_btn_text_circle_shape.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\btn_text_circle_shape.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_tab_ask.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\tab_ask.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_no_label.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\fragment_no_label.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_print_test.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_print_test.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_dialog_round.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\dialog_round.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_a.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\a.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_btn_circle.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\btn_circle.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_selector_tab_question.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\selector_tab_question.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_btn_click_text_color.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\btn_click_text_color.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_icon_home2.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xxhdpi\\icon_home2.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_j.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\j.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_launcher_background.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_g.jpg.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\g.jpg"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_icon_home.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\icon_home.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_icon_back.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\icon_back.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\anim_slide_right_in.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\anim\\slide_right_in.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_m.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\m.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\drawable_btn_left_circle_shape.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\drawable\\btn_left_circle_shape.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_take_pictures.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\take_pictures.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_about.xml.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_bold.png.flat",
+        "source": "G:\\A_____TestDemo\\new_v2_demo\\app\\src\\main\\res\\mipmap-xhdpi\\bold.png"
+    }
+]

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/gray2"
+    tools:context=".label_ui.LabelTemplateActivity">
+
+
+    <!--测试打印画出的Bitmap图片-->
+    <!--<TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="绘制Bitmap打印测试"/>-->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="测试打印机状态"/>
+
+    <Button
+        android:id="@+id/set_text_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="设置字体"/>
+
+    <Button
+        android:id="@+id/btn_print"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:layout_gravity="center_horizontal"
+        android:text="开始打印"/>
+
+    <!--TODO:2023-12-21:添加控件-->
+    <Button
+        android:id="@+id/btn_print_barcode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:layout_gravity="center_horizontal"
+        android:text="打印条码"/>
+
+    <Button
+        android:id="@+id/btn_print_pic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="循环打印"/>
+
+    <Button
+        android:id="@+id/btn_print_test_qrcode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="测试二维码"/>
+
+    <!--TODO:2024-01-29-->
+    <Button
+        android:id="@+id/btn_print_test_printLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="测试打印换行"/>
+    <!--TODO:end-->
+
+    <!--TODO:2024-01-18-->
+    <Button
+        android:id="@+id/btn_print_test_printCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="测试打印机状态"/>
+    <!--TODO:end-->
+
+
+    <!--TODO:2024-05-28-->
+    <Button
+        android:id="@+id/btn_print_reset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="重置打印机"/>
+    <!--TODO:end-->
+
+    <!--TODO:2024-10-23-->
+    <EditText
+        android:id="@+id/edit_density_time"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:layout_gravity="center_horizontal"
+        android:hint="打印浓度"
+        android:inputType="number"
+        android:maxLength="2"
+        android:text="25"
+        android:textColor="@color/black" />
+
+    <Button
+        android:id="@+id/btn_print_setDensity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="设置打印机浓度"/>
+
+    <Button
+        android:id="@+id/btn_print_getDensity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="获取打印机浓度"/>
+    <!--TODO:END-->
+
+    <!--TODO:2025-04-29-->
+    <Button
+        android:id="@+id/btn_print_qr_test"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="visible"
+        android:text="测试打印二维码"/>
+    <!--TODO:end-->
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:orientation="horizontal">
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:text="打印次数"
+        android:textColor="@color/black" />
+
+
+        <EditText
+            android:id="@+id/edit_continue_time"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_gravity="center_vertical"
+            android:hint="打印次数"
+            android:inputType="number"
+            android:maxLength="4"
+            android:text="1"
+            android:textColor="@color/black" />
+    </LinearLayout>
+
+    <!--TODO：end-->
+
+</LinearLayout>

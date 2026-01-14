@@ -1,0 +1,4 @@
+#Wed Sep 25 15:12:14 CST 2024
+base.0=G\:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

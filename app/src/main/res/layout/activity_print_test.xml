@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center_vertical">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="接口测试"
+        />
+    <Button
+        android:id="@+id/get_width_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="获取打印宽度"/>
+
+    <Button
+        android:id="@+id/calibrate_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="校准黑标"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+
+        <!--<EditText
+            android:id="@+id/et_set_markmode"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="默认值-0"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/set_markmode_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="设置黑标模式"/>-->
+        <Switch
+            android:id="@+id/set_markmode_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="设置黑标模式(默认值0,打开为1)"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+
+        <EditText
+            android:id="@+id/et_set_threshold"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="4"
+            android:text="230" />
+
+        <Button
+            android:id="@+id/set_threshold_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="设置黑标阈值"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/get_threshold_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="获取黑标阈值"/>
+
+    <EditText
+        android:id="@+id/et_get_path"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:inputType="textUri"
+        android:hint="字体文件路径"/>
+
+    <Button
+        android:id="@+id/set_fonttype_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="设置字体类型"/>
+
+    <EditText
+        android:id="@+id/et_source_path"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:hint="原文件路径"
+        android:layout_gravity="center_horizontal"
+        android:inputType="textUri" />
+
+    <EditText
+        android:id="@+id/et_target_path"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:hint="目标文件夹"
+        android:layout_gravity="center_horizontal"
+        android:inputType="textUri" />
+
+    <Button
+        android:id="@+id/copy_assets"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="拷贝字体库"/>
+
+    <Button
+        android:id="@+id/print_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="打印"/>
+
+</LinearLayout>

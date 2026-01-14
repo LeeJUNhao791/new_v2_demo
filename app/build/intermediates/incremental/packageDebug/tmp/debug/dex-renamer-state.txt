@@ -1,0 +1,4 @@
+#Tue Apr 29 16:56:13 CST 2025
+base.0=G\:\\A_____TestDemo\\new_v2_demo\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
